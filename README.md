@@ -74,6 +74,19 @@ my-docker-site/
 
 &#x20;  ```bash
 
+## Continuous Integration
+
+GitHub Actions runs the integration tests on every push and pull request. The
+tests validate the Compose configuration, build and start the container, verify
+the main page, and confirm that a file from the mounted `storage/` directory is
+served.
+
+Run the same tests locally:
+
+```bash
+bash tests/test-site.sh
+```bash
+
 &#x20;  docker compose down
 
 &#x20;  ```
