@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Cyber Club 2077</title>
+    <!-- Подключаем шрифты: Roboto для текста и футуристичный Orbitron для заголовков -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <style>
+        /* ПАЛИТРА CYBERPUNK 2077 (ГЛУБОКИЙ ТЕМНЫЙ, ФИРМЕННЫЙ ЖЕЛТЫЙ, НЕОНОВЫЙ ЦИАН) */
+        body {
+            background-color: #040405; /* Угольно-черный / мрачный фон */
+            color: #ffee00; /* Тот самый культовый желтый для акцентов и главного текста */
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, nav a {
+            font-family: 'Orbitron', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* НАВИГАЦИЯ (МЕНЮ) */
+        header {
+            background: #000000;
+            border-bottom: 3px solid #ffee00; /* Яркая желтая линия на стыке */
+            box-shadow: 0 4px 20px rgba(255, 238, 0, 0.25);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #ffee00;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00f0ff; /* Неоново-голубой при наведении */
+            text-shadow: 0 0 10px #00f0ff;
+        }
+
+        /* ОБЩАЯ СТРУКТУРА СЕКЦИЙ */
+        section {
+            padding: 80px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* ЭФФЕКТЫ ДЛЯ ЗАГОЛОВКОВ */
+        h1 {
+            font-size: 3.5rem;
+            color: #000000;
+            background-color: #ffee00; /* Заголовок на желтой плашке в стиле лого игры */
+            display: inline-block;
+            padding: 10px 30px;
+            margin-bottom: 25px;
+            transform: skewX(-10deg); /* Фирменный скос киберпанка */
+            box-shadow: 4px 4px 0px #00f0ff;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: #fff;
+            text-shadow: 0 0 10px #ffee00, 0 0 20px rgba(255, 238, 0, 0.6);
+            margin-bottom: 30px;
+        }
+
+        p {
+            color: #a4a7b0; /* Удобочитаемый стальной цвет для описаний */
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* КНОПКИ */
+        button {
+            background: #ffee00;
+            border: none;
+            color: #000;
+            padding: 14px 35px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 800;
+            cursor: pointer;
+            text-transform: uppercase;
+            transform: skewX(-10deg);
+            transition: 0.2s;
+            box-shadow: 3px 3px 0px #00f0ff;
+        }
+
+        button:hover {
+            background: #00f0ff;
+            color: #000;
+            box-shadow: -3px -3px 0px #ffee00;
+        }
+
+        /* СПИСКИ И ФИШКИ */
+        ul {
+            list-style: none;
+            padding: 0;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        li {
+            border-left: 4px solid #ffee00; /* Желтый индикатор слева */
+            background: #111113; /* Темно-серый хай-тек блок */
+            padding: 20px;
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        li:hover {
+            border-left-color: #00f0ff;
+            background: #161619;
+        }
+
+        li strong {
+            color: #fff;
+            font-family: 'Orbitron', sans-serif;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* ФОРМА ОБРАТНОЙ СВЯЗИ */
+        form {
+            background: #111113;
+            border: 1px solid #333;
+            border-top: 4px solid #ffee00;
+            padding: 30px;
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 8px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.9rem;
+            color: #ffee00;
+        }
+
+        input[type="text"], textarea {
+            width: 100%;
+            padding: 12px;
+            background: #000;
+            border: 1px solid #333;
+            color: #fff;
+            font-family: 'Roboto', sans-serif;
+            box-sizing: border-box;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        input[type="text"]:focus, textarea:focus {
+            outline: none;
+            border-color: #ffee00;
+            box-shadow: 0 0 10px rgba(255, 238, 0, 0.4);
+        }
+
+        /* ПОДВАЛ (FOOTER) */
+        footer {
+            border-top: 1px solid #111113;
+            background: #000;
+            padding: 25px 0;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #555861;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION MENU -->
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#contacts">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- SECTION 1: HERO SCREEN -->
+    <section id="home">
+        <h1>CYBER CLUB</h1>
+        <p style="margin-top: 20px;">Neon 80s vibes, classic vinyl sound, and the good old times wrapped in cyberpunk reality.</p>
+        <button type="button">Step Inside</button>
+    </section>
+
+    <!-- SECTION 2: ABOUT US -->
+    <section id="about">
+        <h2>Our Story</h2>
+        <p>We gathered the finest artifacts of past eras in one place. Here you will find working arcade machines, cassette players, retro consoles, and that cozy nostalgic atmosphere everyone misses so much.</p>
+    </section>
+
+    <!-- SECTION 3: FEATURES / GALLERY -->
+    <section id="features">
+        <h2>What We Have</h2>
+        <ul>
+            <li><strong>Arcade Machines:</strong> Pac-Man, Street Fighter, and original Pinball tables.</li>
+            <li><strong>Vinyl Beats:</strong> A massive collection of records from classic rock to synth-pop.</li>
+            <li><strong>Cozy Lounge:</strong> Authentic craft sodas and milkshakes served in vintage glassware.</li>
+        </ul>
+    </section>
+
+    <!-- SECTION 4: CONTACT & BOOKING FORM -->
+    <section id="contacts">
+        <h2>Book a Table / Drop a Line</h2>
+        
+        <form>
+            <label for="username">Your Name:</label>
+            <input type="text" id="username" placeholder="Marty McFly" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" rows="4" placeholder="I want to reserve an arcade cabinet for tonight..." required></textarea>
+
+            <button type="submit">Send into the Past</button>
+        </form>
+
+        <div style="margin-top: 40px;">
+            <h2>Find Us Here</h2>
+            <p style="margin-bottom: 5px;">1985 Neon Street, Retro City</p>
+            <p>Phone: 555-RETRO</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Retro Club. All rights reserved in the past and the future.</p>
+    </footer>
+
+</body>
+</html>
