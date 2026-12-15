@@ -1,0 +1,9 @@
+services:
+  carcam-web:
+    build: .
+    container_name: carcam-site
+    ports:
+      - "8080:80"
+    volumes:
+      - ./storage:/usr/share/nginx/html/storage
+    restart: unless-stopped
